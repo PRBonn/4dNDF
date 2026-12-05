@@ -10,7 +10,7 @@
 
 
   <p align="center">
-    <a href="https://www.ipb.uni-bonn.de/people/xingguang-zhong/index.html"><strong>Xingguang Zhong</strong></a>
+    <a href="https://starryn.github.io/"><strong>Xingguang Zhong</strong></a>
     ·
     <a href="https://www.ipb.uni-bonn.de/people/yue-pan/index.html"><strong>Yue Pan</strong></a>
     ·
